@@ -19,9 +19,9 @@ with open(config_path, "r") as f:
 # Load model and threshold
 # -----------------------------
 
-st.set_page_config(page_title="Student Risk Predictor")
+st.set_page_config(page_title="Student Performance Predictor")
 
-st.title("🎓 Student Performance Risk Predictor")
+st.title("🎓 Student Performance Predictor")
 st.write("Predict whether a student is at risk of failing.")
 
 # -----------------------------
